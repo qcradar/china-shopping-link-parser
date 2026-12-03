@@ -1,0 +1,35 @@
+{
+  "name": "@qcradar/china-shopping-link-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency parser and normalizer for Taobao, Tmall, Weidian, 1688, and cross-border shopping-agent product URLs.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "keywords": [
+    "taobao",
+    "weidian",
+    "1688",
+    "url-parser",
+    "shopping-agent",
+    "ecommerce",
+    "qcradar"
+  ],
+  "homepage": "https://qcradar.com/qc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qcradar/china-shopping-link-parser.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
