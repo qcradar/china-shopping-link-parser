@@ -37,6 +37,7 @@ parseProductLink('https://www.superbuy.com/en/page/buy/?url=https%3A%2F%2Fweidia
 
 This parser reflects the URL normalization rules used across QCRadar's live cross-border shopping tools:
 
+- **[Live Web Demo — Shopping Agent Link Converter](https://qcradar.com/link-converter)** — Convert wrapped agent URLs (including legacy [Pandabuy links](https://qcradar.com/link-converter/pandabuy)) into clean raw Weidian, Taobao & 1688 links or bulk-convert up to 100 links with CSV export
 - **[QCRadar QC Photo Finder](https://qcradar.com/qc)** — Search warehouse inspection photos by Taobao, Weidian, 1688, or shopping-agent link
 - **[Shopping Agent Directory](https://qcradar.com/platforms)** — Compare FX spreads, service fees, and warehouse storage windows across 30+ agents
 - **[International Shipping Estimator](https://qcradar.com/shipping-cost)** — Compare real carrier quotes and volumetric weight rules across 11 destination countries
