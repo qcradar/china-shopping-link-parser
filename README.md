@@ -39,8 +39,10 @@ This parser reflects the URL normalization rules used across QCRadar's live cros
 
 - **[Live Web Demo — Shopping Agent Link Converter](https://qcradar.com/link-converter)** — Convert wrapped agent URLs (including legacy [Pandabuy links](https://qcradar.com/link-converter/pandabuy)) into clean raw Weidian, Taobao & 1688 links or bulk-convert up to 100 links with CSV export
 - **[QCRadar QC Photo Finder](https://qcradar.com/qc)** — Search warehouse inspection photos by Taobao, Weidian, 1688, or shopping-agent link
-- **[Shopping Agent Directory](https://qcradar.com/platforms)** — Compare FX spreads, service fees, and warehouse storage windows across 30+ agents
+- **[Verified Agent Spreadsheets](https://qcradar.com/spreadsheet)** — Compare FX spreads, service fees, and warehouse storage windows across 30+ agents
 - **[International Shipping Estimator](https://qcradar.com/shipping-cost)** — Compare real carrier quotes and volumetric weight rules across 11 destination countries
+- **[Haul Planner & Volumetric Weight Calculator](https://qcradar.com/haul-planner)** — Estimate multi-item parcel actual vs. volumetric weight across 36 categories
+- **Featured Agent Profiles**: [KakoBuy](https://qcradar.com/kakobuy-spreadsheet) · [OopBuy](https://qcradar.com/oopbuy-spreadsheet) · [LitBuy](https://qcradar.com/litbuy-spreadsheet) · [USFans](https://qcradar.com/usfans-spreadsheet) · [Sugargoo](https://qcradar.com/sugargoo-spreadsheet) · [Boonbuy](https://qcradar.com/boonbuy-spreadsheet)
 - **[Open Documentation](https://qcradar.github.io/qc-finder-architecture.html)** — Privacy architecture and local link-resolution design notes
 
 ## Testing
