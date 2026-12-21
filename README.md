@@ -44,6 +44,7 @@ This parser reflects the URL normalization rules used across QCRadar's live cros
 - **[Haul Planner & Volumetric Weight Calculator](https://qcradar.com/haul-planner)** — Estimate multi-item parcel actual vs. volumetric weight across 36 categories
 - **Featured Agent Profiles**: [KakoBuy](https://qcradar.com/kakobuy-spreadsheet) · [OopBuy](https://qcradar.com/oopbuy-spreadsheet) · [LitBuy](https://qcradar.com/litbuy-spreadsheet) · [USFans](https://qcradar.com/usfans-spreadsheet) · [Sugargoo](https://qcradar.com/sugargoo-spreadsheet) · [Boonbuy](https://qcradar.com/boonbuy-spreadsheet)
 - **[Open Documentation](https://qcradar.github.io/qc-finder-architecture.html)** — Privacy architecture and local link-resolution design notes
+- **Official Browser Extensions**: [Chrome Web Store](https://chromewebstore.google.com/detail/qcradar-qc-finder-%E2%80%94-qc-ph/enoklfaobjnbgmjpkofcpfkdkcfpenne) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/qcradar-qc-finder-%E2%80%94-qc-ph/nimijaiopcjkgdaandemhachfngonapa) · [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/qcradar-qc-finder/)
 
 ## Testing
 
